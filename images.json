@@ -69,6 +69,14 @@
     {
       "path": "PortfolioImg/mspaint/art3.png",
       "caption": "Art3"
+    },
+    {
+      "path": "PortfolioImg/mspaint/art4.png",
+      "caption": "Art4"
+    },
+    {
+      "path": "PortfolioImg/mspaint/art5.png",
+      "caption": "Art5"
     }
   ]
 }
