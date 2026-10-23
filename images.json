@@ -1,5 +1,9 @@
 {
-  "pixelart": [
+  "pixelart": [    
+    {
+      "path": "PortfolioImg/pixelart/Wizard Lady.gif",
+      "caption": "Airplanes"
+    },
     {
       "path": "PortfolioImg/pixelart/airplanes.png",
       "caption": "Airplanes"
